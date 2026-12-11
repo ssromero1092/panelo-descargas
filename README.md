@@ -10,7 +10,7 @@ apps y fija tus favoritas con un toque.
 | Computadora | Archivo | Requisitos |
 |---|---|---|
 | Mac | `Panelo-1.0.0.dmg` | Chip Apple (M1 o posterior), macOS 13 o superior |
-| Windows | En breve | Windows 10 u 11 de 64 bits |
+| Windows | `PaneloSetup-1.0.0.exe` | Windows 10 u 11 de 64 bits |
 
 La app del celular está por ahora en pruebas (iPhone y Android).
 
