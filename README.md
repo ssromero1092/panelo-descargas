@@ -5,14 +5,12 @@ apps y fija tus favoritas con un toque.
 
 ## Descargar el programa para la computadora
 
-**[Descargar la última versión](https://github.com/ssromero1092/panelo-descargas/releases/latest)**
+**[Página de Panelo](https://ssromero1092.github.io/panelo-descargas/)** · **[Descargar la última versión](https://github.com/ssromero1092/panelo-descargas/releases/latest)**
 
 | Computadora | Archivo | Requisitos |
 |---|---|---|
-| Mac | `Panelo-1.0.0.dmg` | Chip Apple (M1 o posterior), macOS 13 o superior |
-| Windows | `PaneloSetup-1.0.0.exe` | Windows 10 u 11 de 64 bits |
-
-La app del celular está por ahora en pruebas (iPhone y Android).
+| Mac | `Panelo-1.0.1.dmg` | Chip Apple (M1 o posterior), macOS 13 o superior |
+| Windows | `PaneloSetup-1.0.1.exe` | Windows 10 u 11 de 64 bits |
 
 ### Mac
 
@@ -22,7 +20,7 @@ La app del celular está por ahora en pruebas (iPhone y Android).
 
 ### Windows
 
-1. Abre `PaneloSetup-1.0.0.exe`.
+1. Abre `PaneloSetup-1.0.1.exe`.
 2. Si aparece **"Windows protegió su PC"**, pulsa **Más información → Ejecutar de
    todas formas** (el instalador todavía no está firmado).
 3. Panelo queda junto al reloj.
